@@ -22,6 +22,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -51,6 +52,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           brand?: string | null
           card_limit?: number
@@ -86,6 +88,7 @@ export type Database = {
           total_value: number
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           breakdown?: Json | null
           created_at?: string
@@ -125,6 +128,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           avg_price?: number
           book_value_per_share?: number | null
@@ -175,6 +179,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           accent_color?: string
           created_at?: string
@@ -199,6 +204,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           color?: string
           created_at?: string
@@ -222,6 +228,7 @@ export type Database = {
           transaction_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           tag_id: string
@@ -272,6 +279,7 @@ export type Database = {
           type: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           billing_month?: string | null
