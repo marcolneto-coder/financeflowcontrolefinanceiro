@@ -154,6 +154,7 @@ export function setStoredFontSize(size: number) {
 const accentFrom = (value: string) => ({ primary: value, ring: value, sidebarPrimary: value });
 
 export const ACCENT_COLORS: Record<string, { primary: string; ring: string; sidebarPrimary: string }> = {
+  rico: accentFrom("oklch(0.68 0.21 42)"),
   blue: accentFrom("oklch(0.7 0.12 220)"),
   sky: accentFrom("oklch(0.74 0.13 235)"),
   cyan: accentFrom("oklch(0.7 0.12 195)"),

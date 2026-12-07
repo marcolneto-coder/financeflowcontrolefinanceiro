@@ -51,7 +51,7 @@ export function AppSidebar() {
               Finance Flow
             </span>
             <span className="text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-              Wealth Console
+              Invest &amp; Banking
             </span>
           </div>
           {isMobile && (

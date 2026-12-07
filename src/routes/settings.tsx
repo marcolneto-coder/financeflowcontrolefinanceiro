@@ -17,6 +17,7 @@ export const Route = createFileRoute("/settings")({
 });
 
 const ACCENT_OPTIONS = [
+  { name: "Rico", value: "rico", color: "#ff5a00" },
   { name: "Azul", value: "blue", color: "#3b82f6" },
   { name: "Céu", value: "sky", color: "#0ea5e9" },
   { name: "Ciano", value: "cyan", color: "#06b6d4" },

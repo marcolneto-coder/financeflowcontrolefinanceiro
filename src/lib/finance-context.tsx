@@ -58,7 +58,7 @@ const initialState: FinanceState = {
   categories: [],
   creditCards: [],
   tags: [],
-  accentColor: "blue",
+  accentColor: "rico",
 };
 
 // DB row → app types
@@ -170,7 +170,7 @@ export function FinanceProvider({ children }: { children: ReactNode }) {
       return tx;
     });
 
-    const accentColor = profile?.accent_color || "blue";
+    const accentColor = profile?.accent_color || "rico";
     applyAccentColor(accentColor);
 
     setState({ transactions, categories, creditCards, tags, accentColor });
